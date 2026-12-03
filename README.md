@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-study — Forge app — offline, single-file, no account, no telemetry." width="100%">
+  <img src="assets/readme/card.svg" alt="app-study — A page of notes into active recall — cards answered verbatim from your own text, SM-2 scheduling, and a tutor that asks without ever giving the answer." width="100%">
 </p>
 <!-- visual:end -->
 
