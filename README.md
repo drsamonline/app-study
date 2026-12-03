@@ -1,5 +1,12 @@
 # Study
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-study — Forge app — offline, single-file, no account, no telemetry." width="100%">
+</p>
+<!-- visual:end -->
+
+
 A page of notes into **active recall**. Every card's answer is a piece of the page, the schedule
 brings back what you forgot, and the tutor asks about your notes without ever telling you the answer.
 
