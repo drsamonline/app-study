@@ -94,6 +94,12 @@ node tests/ui-tests.js        # the page in jsdom — 38 assertions (needs the d
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+206 passed, 0 failed
+```
+
 Mutation-tested five ways on 25/11/2026: a card whose answer is not from the page (1 failure),
 "again" scheduled like "easy" (3), review dates dropped on the round trip (2), a tutor that states
 the answer (2), and a tutor that accepts any subject (2) each turned the suite red; restored,
